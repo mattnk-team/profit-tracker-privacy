@@ -45,18 +45,19 @@
   <h2>Purchases and subscriptions</h2>
   <p>Apple processes purchases and subscriptions through the App Store. Profit Tracker does not receive or store your payment card details.</p>
   <p>We use RevenueCat to verify purchases, manage and restore access to Pro features and understand subscription activity. RevenueCat may process a subscription identifier, purchase history, product identifiers and subscription status. Turning off optional usage analytics does not disable purchase verification.</p>
+  <p>RevenueCat may use your IP address to estimate your country for subscription reporting, even if you leave optional analytics off. RevenueCat says it discards the IP address after determining the country. The country may remain on your subscription record. Profit Tracker does not request access to your GPS location.</p>
 
   <h2 id="analytics">Optional usage analytics</h2>
   <p>Starting with version 1.03, you can choose to share usage information to help us understand which features people use and how often they return. You can use the app without enabling analytics.</p>
   <p>If you opt in, we send limited information to PostHog for processing in the United States. This may include the following information.</p>
   <ul>
     <li>A random identifier that lets us recognise repeat use of the same installation.</li>
-    <li>Events such as viewing the dashboard or archiving an invoice, and when they occurred.</li>
+    <li>Events such as viewing the dashboard, archiving an invoice, starting a subscription or restoring a purchase, and when they occurred.</li>
     <li>Technical details such as the app version, operating system and whether you use TestFlight or the App Store version.</li>
   </ul>
   <p>TestFlight and App Store installations use separate identifiers. Choosing to share analytics in TestFlight does not opt you in to analytics in the App Store version.</p>
   <p>We do not send PostHog financial amounts, transaction descriptions, customer details, invoice contents, receipt images, recognised receipt text or banking details. We do not record your screen or use these events for advertising or tracking across other companies’ apps and websites.</p>
-  <p>Turn off analytics in <strong>Settings</strong> at any time to stop further usage analytics from being sent. This does not automatically delete events already received by PostHog.</p>
+  <p>Turn off analytics in <strong>Settings</strong> at any time to stop further usage analytics from being sent. Turning analytics off removes the current analytics identifier from your device. If you opt in again, the app creates a new identifier. These changes do not erase events already received by PostHog or delete subscription records held by RevenueCat.</p>
 
   <h2>Receipt scanning</h2>
   <p>When you scan a receipt with Pro, Apple Vision recognises text on your device. Recognition works offline. We do not upload the image or text to an external recognition service. You can review and correct the details before saving the expense.</p>
@@ -65,13 +66,13 @@
   <p>Keep a backup of important business records. If you share an invoice, export a report or save a backup, the recipient or service you choose may keep a separate copy. Device backups may also include app data, depending on your device settings. Deleting a record in the app does not remove copies already saved elsewhere.</p>
 
   <h2>Data sharing and service providers</h2>
-  <p>We do not sell or rent your personal information. We use Apple for purchases, RevenueCat for subscriptions and PostHog for optional usage analytics. When your device connects to an online service, the service receives your IP address to handle the connection. Providers may use it to estimate an approximate location, such as your country.</p>
+  <p>We do not sell or rent your personal information. We use Apple for purchases, RevenueCat for subscriptions and PostHog for optional usage analytics. When your device connects to an online service, the service receives your IP address to handle the connection. Profit Tracker asks PostHog to disable location enrichment for usage events.</p>
   <p>Read the privacy policies of <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.revenuecat.com/privacy/">RevenueCat</a> and <a href="https://posthog.com/privacy">PostHog</a> for more information.</p>
 
   <h2>Retention and deletion</h2>
   <p>You can manage your local records in the app. Deleting the app from your device removes its local data. It does not cancel your subscription. You can manage subscriptions in your Apple Account settings.</p>
-  <p>Previously sent analytics events are subject to the retention settings for our PostHog project. Apple and RevenueCat may retain purchase records to verify transactions, restore entitlements and meet legal obligations.</p>
-  <p>To ask about retention or request access, correction or deletion of information we hold, contact us below. Because analytics uses a random installation identifier, we may need that identifier to locate your events. Your name or email address alone may be insufficient. Please do not send receipts, financial records or payment details.</p>
+  <p>Our PostHog project has a one-year retention period for usage events. Older events may remain in storage or backups while PostHog completes deletion. Apple and RevenueCat may retain purchase records to verify transactions, restore entitlements and meet legal obligations.</p>
+  <p>To ask about retention or request access, correction or deletion of information we hold, contact us below. The app does not display the random analytics identifier. We may be unable to locate your past events from your name or email address, particularly after you turn off analytics. Please do not send receipts, financial records or payment details.</p>
 
   <h2>Changes to this policy</h2>
   <p>We may update this policy when our features or data practices change. We will publish the latest version on this page with the date of the update.</p>
